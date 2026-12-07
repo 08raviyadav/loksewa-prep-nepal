@@ -175,7 +175,7 @@ void main() {
         final repo = DataRepository();
         final exams = await repo.exams();
         final dates = await repo.examDates();
-        expect(dates, hasLength(234));
+        expect(dates, hasLength(282));
         final unmapped = dates
             .where((d) => examForExamDate(d, exams) == null)
             .map((d) => d.id)
@@ -199,10 +199,13 @@ void main() {
         // merged 2026-11-22 (PSC Section Officer, Gandaki PSC,
         // Karnali PSC, TSC licence, Nepal Army) add 124 unmapped —
         // only the Section Officer deadline maps to an Exam:
-        // 88 + 124 = 212.
-        expect(unmapped, hasLength(212));
-        final mapped = 234 - unmapped.length;
-        expect(mapped, 22);
+        // 88 + 124 = 212. The 48 merged 2026-12-07 (NPC 32nd,
+        // Gandaki PSC 8th/5th, Koshi PSC, Karnali/Bagmati/Army)
+        // add 46 unmapped — only the 2 NPC pharmacy exams map:
+        // 212 + 46 = 258.
+        expect(unmapped, hasLength(258));
+        final mapped = 282 - unmapped.length;
+        expect(mapped, 24);
       },
     );
 
@@ -214,7 +217,9 @@ void main() {
       // the original 20 carried 8 medium entries; the 27 merged
       // 2026-11-15 add 24 medium (the 3 PLSC ones are high); the
       // 125 merged 2026-11-22 are all medium: 94 + 125 = 219.
-      expect(medium, hasLength(219));
+      // The 48 merged 2026-12-07 add 8 medium (40 high):
+      // 219 + 8 = 227.
+      expect(medium, hasLength(227));
     });
   });
 
