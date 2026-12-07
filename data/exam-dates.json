@@ -1046,6 +1046,39 @@
  },
  {
   "confidence": "high",
+  "date_bs": "2083-08-26",
+  "exam": "npc-pharmacy",
+  "id": "npc-32nd-pharmacist-exam",
+  "kind": "exam",
+  "source": "https://www.nepalpharmacycouncil.org.np/news-details/138",
+  "title_en": "NPC 32nd Name Registration Examination — Pharmacist",
+  "title_ne": "नेपाल फार्मेसी परिषद् ३२औं नामदर्ता परीक्षा — फार्मासिस्ट",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-08-26",
+  "exam": "gandaki-psc-8th-medical-officer",
+  "id": "gandaki-psc-8th-medical-officer-first-paper",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/exam_center/17949729374946_17936823209600_7-11.pdf",
+  "title_en": "Gandaki PSC — Medical Officer 8th level First Paper exam (revised date, Notice 165/2083-84)",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग मेडिकल अधिकृत आठौं तह प्रथम पत्र परीक्षा (संशोधित मिति)",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "medium",
+  "date_bs": "2083-08-26",
+  "exam": "karnali-psc-5th",
+  "id": "karnali-psc-5th-sr-admin-audit-asst-preliminary",
+  "kind": "exam",
+  "source": "https://ppsc.karnali.gov.np/content/9905/exam-center/",
+  "title_en": "Karnali PSC — Senior Administration / Internal Audit Assistant (Local Administration, 5th level) preliminary exam (Ads 303-310/2083-84)",
+  "title_ne": "कर्णाली प्रदेश लोक सेवा — वरिष्ठ प्रशासन / आन्तरिक लेखापरीक्षण सहायक (स्थानीय प्रशासन, पाँचौं तह) प्रारम्भिक परीक्षा",
+  "verified": "2026-12-06"
+ },
+ {
+  "confidence": "high",
   "date_bs": "2083-08-27",
   "exam": "bar-council",
   "id": "bar-council-35th-advocate-day2",
@@ -1089,6 +1122,28 @@
   "verified": "2026-10-31"
  },
  {
+  "confidence": "high",
+  "date_bs": "2083-08-27",
+  "exam": "gandaki-psc-8th-medical-officer",
+  "id": "gandaki-psc-8th-medical-officer-second-paper",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/exam_center/17949729374946_17936823209600_7-11.pdf",
+  "title_en": "Gandaki PSC — Medical Officer 8th level Second Paper exam (revised date, Notice 165/2083-84)",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग मेडिकल अधिकृत आठौं तह द्वितीय पत्र परीक्षा (संशोधित मिति)",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-08-27",
+  "exam": "gandaki-psc-8th-ayurveda-physician",
+  "id": "gandaki-psc-8th-ayurveda-physician-first-paper",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/exam_center/17949729374946_17936823209600_7-11.pdf",
+  "title_en": "Gandaki PSC — Ayurveda Physician 8th level First Paper exam (revised date, Notice 165/2083-84)",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग आयुर्वेद चिकित्सक आठौं तह प्रथम पत्र परीक्षा (संशोधित मिति)",
+  "verified": "2026-11-29"
+ },
+ {
   "confidence": "medium",
   "date_bs": "2083-08-28",
   "exam": "forensic-lab-asst-accounts-officer",
@@ -1122,6 +1177,28 @@
   "verified": "2026-11-09"
  },
  {
+  "confidence": "high",
+  "date_bs": "2083-08-28",
+  "exam": "gandaki-psc-8th-ayurveda-physician",
+  "id": "gandaki-psc-8th-ayurveda-physician-second-paper",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/exam_center/17949729374946_17936823209600_7-11.pdf",
+  "title_en": "Gandaki PSC — Ayurveda Physician 8th level Second Paper exam (revised date, Notice 165/2083-84)",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग आयुर्वेद चिकित्सक आठौं तह द्वितीय पत्र परीक्षा (संशोधित मिति)",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-08-28",
+  "exam": "gandaki-psc-8th-dental-surgeon",
+  "id": "gandaki-psc-8th-dental-surgeon-first-paper",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/exam_center/17949729374946_17936823209600_7-11.pdf",
+  "title_en": "Gandaki PSC — Dental Surgeon 8th level First Paper exam (revised date, Notice 165/2083-84)",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग डेन्टल सर्जन आठौं तह प्रथम पत्र परीक्षा (संशोधित मिति)",
+  "verified": "2026-11-29"
+ },
+ {
   "confidence": "medium",
   "date_bs": "2083-08-29",
   "exam": "forensic-lab-sr-scientific-officer-chem",
@@ -1142,6 +1219,28 @@
   "title_en": "Health Service 9th level First Paper exam",
   "title_ne": "स्वास्थ्य सेवा नवौं तह प्रथम पत्र परीक्षा",
   "verified": "2026-10-31"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-08-29",
+  "exam": "gandaki-psc-5th",
+  "id": "gandaki-psc-5th-level-application-deadline",
+  "kind": "deadline",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC 5th level (Technical & Non-Technical) application deadline (Notice 203/2083-84)",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग पाँचौं तह आवेदन म्याद (सूचना २०३/२०८३-८४)",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-08-29",
+  "exam": "gandaki-psc-8th-dental-surgeon",
+  "id": "gandaki-psc-8th-dental-surgeon-second-paper",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/exam_center/17949729374946_17936823209600_7-11.pdf",
+  "title_en": "Gandaki PSC — Dental Surgeon 8th level Second Paper exam (revised date, Notice 165/2083-84)",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग डेन्टल सर्जन आठौं तह द्वितीय पत्र परीक्षा (संशोधित मिति)",
+  "verified": "2026-11-29"
  },
  {
   "confidence": "high",
@@ -1166,6 +1265,17 @@
   "verified": "2026-11-15"
  },
  {
+  "confidence": "medium",
+  "date_bs": "2083-09-02",
+  "exam": "nepal-army-welfare-contract",
+  "id": "nepal-army-welfare-contract-application-deadline",
+  "kind": "deadline",
+  "source": "https://www.collegenp.com/vacancy/nepal-army-welfare-directorate-contract-vacancy-2083",
+  "title_en": "Nepal Army Welfare Directorate contract posts application deadline (Adv. 083/84/02)",
+  "title_ne": "नेपाली सेना कल्याणकारी निर्देशनालय करार सेवा आवेदन म्याद",
+  "verified": "2026-12-06"
+ },
+ {
   "confidence": "high",
   "date_bs": "2083-09-03",
   "exam": "plsc",
@@ -1188,6 +1298,39 @@
   "verified": "2026-11-22"
  },
  {
+  "confidence": "high",
+  "date_bs": "2083-09-04",
+  "exam": "npc-pharmacy",
+  "id": "npc-32nd-pharmacy-assistant-exam",
+  "kind": "exam",
+  "source": "https://www.nepalpharmacycouncil.org.np/news-details/138",
+  "title_en": "NPC 32nd Name Registration Examination — Pharmacy Assistant",
+  "title_ne": "नेपाल फार्मेसी परिषद् ३२औं नामदर्ता परीक्षा — फार्मेसी सहायक",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-09-04",
+  "exam": "koshi-psc-medical-officer",
+  "id": "koshi-psc-medical-officer-first-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1755/official-level-eighth-level-advertisement-no-notice-of/",
+  "title_en": "Koshi PSC — Medical Officer 8th level First Paper exam (Ads 8001-8004/083-84)",
+  "title_ne": "कोशी प्रदेश लोक सेवा — मेडिकल अधिकृत आठौं तह प्रथम पत्र परीक्षा",
+  "verified": "2026-12-06"
+ },
+ {
+  "confidence": "medium",
+  "date_bs": "2083-09-04",
+  "exam": "koshi-psc-engineer-building-architecture",
+  "id": "koshi-psc-engineer-building-architecture-first-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1756/officer-level-seventh-level-technician-advertisement-no-notice/",
+  "title_en": "Koshi PSC — Engineer (Civil: Building & Architecture) 7th level First Paper exam (Ad 7005/083-84)",
+  "title_ne": "कोशी प्रदेश लोक सेवा — इन्जिनियर (सिभिल: भवन तथा वास्तुकला) सातौं तह प्रथम पत्र परीक्षा",
+  "verified": "2026-12-06"
+ },
+ {
   "confidence": "medium",
   "date_bs": "2083-09-05",
   "exam": "gandaki-psc-engineer",
@@ -1197,6 +1340,28 @@
   "title_en": "Gandaki PSC — Engineer (Civil: General/Sanitary/Irrigation/Local) 7th level Second Paper exam",
   "title_ne": "गण्डकी प्रदेश लोक सेवा — इन्जिनियर (सिभिल) सातौं तह द्वितीय पत्र परीक्षा",
   "verified": "2026-11-22"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-09-05",
+  "exam": "koshi-psc-medical-officer",
+  "id": "koshi-psc-medical-officer-second-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1755/official-level-eighth-level-advertisement-no-notice-of/",
+  "title_en": "Koshi PSC — Medical Officer 8th level Second Paper exam (Ads 8001-8004/083-84)",
+  "title_ne": "कोशी प्रदेश लोक सेवा — मेडिकल अधिकृत आठौं तह द्वितीय पत्र परीक्षा",
+  "verified": "2026-12-06"
+ },
+ {
+  "confidence": "medium",
+  "date_bs": "2083-09-05",
+  "exam": "koshi-psc-engineer-building-architecture",
+  "id": "koshi-psc-engineer-building-architecture-second-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1756/officer-level-seventh-level-technician-advertisement-no-notice/",
+  "title_en": "Koshi PSC — Engineer (Civil: Building & Architecture) 7th level Second Paper exam (Ad 7005/083-84)",
+  "title_ne": "कोशी प्रदेश लोक सेवा — इन्जिनियर (सिभिल: भवन तथा वास्तुकला) सातौं तह द्वितीय पत्र परीक्षा",
+  "verified": "2026-12-06"
  },
  {
   "confidence": "medium",
@@ -1233,6 +1398,17 @@
  },
  {
   "confidence": "medium",
+  "date_bs": "2083-09-08",
+  "exam": "bagmati-psc-9th",
+  "id": "bagmati-psc-9th-level-application-deadline",
+  "kind": "deadline",
+  "source": "http://Spsc.bagamati.gov.np/content/480/advertisement-of-internal-inter-service--inter-level-and-open/",
+  "title_en": "Bagmati PSC Officer 9th level (Provincial Civil / Local Service) application deadline (Notice 101/083-84)",
+  "title_ne": "बागमती प्रदेश लोक सेवा आयोग अधिकृत नवौं तह आवेदन म्याद (सूचना १०१/०८३-८४)",
+  "verified": "2026-12-06"
+ },
+ {
+  "confidence": "medium",
   "date_bs": "2083-09-09",
   "exam": "gandaki-psc-agriculture",
   "id": "gandaki-psc-agriculture-first-paper",
@@ -1241,6 +1417,28 @@
   "title_en": "Gandaki PSC — Agriculture Officer 7th level First Paper exam",
   "title_ne": "गण्डकी प्रदेश लोक सेवा — कृषि अधिकृत सातौं तह प्रथम पत्र परीक्षा",
   "verified": "2026-11-22"
+ },
+ {
+  "confidence": "medium",
+  "date_bs": "2083-09-09",
+  "exam": "nepal-army-sainya",
+  "id": "nepal-army-sainya-follower-application-deadline",
+  "kind": "deadline",
+  "source": "https://blog.educatenepal.com/2024/12/jobs-at-nepal-army.html",
+  "title_en": "Nepal Army Sainya and trade follower application deadline (regular fee)",
+  "title_ne": "नेपाली सेना सैन्य तथा विभिन्न ट्रेड फलोअर आवेदन म्याद (नियमित दस्तुर)",
+  "verified": "2026-12-06"
+ },
+ {
+  "confidence": "medium",
+  "date_bs": "2083-09-09",
+  "exam": "koshi-psc-engineer-civil-general",
+  "id": "koshi-psc-engineer-civil-general-first-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1756/officer-level-seventh-level-technician-advertisement-no-notice/",
+  "title_en": "Koshi PSC — Engineer (Civil General) 7th level First Paper exam (Ads 7001-7004/083-84)",
+  "title_ne": "कोशी प्रदेश लोक सेवा — इन्जिनियर (सिभिल जनरल) सातौं तह प्रथम पत्र परीक्षा",
+  "verified": "2026-12-06"
  },
  {
   "confidence": "medium",
@@ -1266,6 +1464,17 @@
  },
  {
   "confidence": "medium",
+  "date_bs": "2083-09-10",
+  "exam": "koshi-psc-engineer-civil-general",
+  "id": "koshi-psc-engineer-civil-general-second-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1756/officer-level-seventh-level-technician-advertisement-no-notice/",
+  "title_en": "Koshi PSC — Engineer (Civil General) 7th level Second Paper exam (Ads 7001-7004/083-84)",
+  "title_ne": "कोशी प्रदेश लोक सेवा — इन्जिनियर (सिभिल जनरल) सातौं तह द्वितीय पत्र परीक्षा",
+  "verified": "2026-12-06"
+ },
+ {
+  "confidence": "medium",
   "date_bs": "2083-09-11",
   "exam": "gandaki-psc-education",
   "id": "gandaki-psc-education-second-paper",
@@ -1274,6 +1483,17 @@
   "title_en": "Gandaki PSC — Education Officer / Section Officer (Education) 7th level Second Paper exam",
   "title_ne": "गण्डकी प्रदेश लोक सेवा — शिक्षा अधिकृत / शाखा अधिकृत (शिक्षा) सातौं तह द्वितीय पत्र परीक्षा",
   "verified": "2026-11-22"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-09-11",
+  "exam": "koshi-psc-veterinarian",
+  "id": "koshi-psc-veterinarian-first-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1757/exam-center-agri1234/",
+  "title_en": "Koshi PSC — Veterinarian 7th level First Paper exam",
+  "title_ne": "कोशी प्रदेश लोक सेवा — पशु चिकित्सक सातौं तह प्रथम पत्र परीक्षा",
+  "verified": "2026-12-06"
  },
  {
   "confidence": "medium",
@@ -1285,6 +1505,17 @@
   "title_en": "Gandaki PSC — Education Officer / Section Officer (Education) 7th level Third Paper exam",
   "title_ne": "गण्डकी प्रदेश लोक सेवा — शिक्षा अधिकृत / शाखा अधिकृत (शिक्षा) सातौं तह तृतीय पत्र परीक्षा",
   "verified": "2026-11-22"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-09-12",
+  "exam": "koshi-psc-veterinarian",
+  "id": "koshi-psc-veterinarian-second-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1757/exam-center-agri1234/",
+  "title_en": "Koshi PSC — Veterinarian 7th level Second Paper exam",
+  "title_ne": "कोशी प्रदेश लोक सेवा — पशु चिकित्सक सातौं तह द्वितीय पत्र परीक्षा",
+  "verified": "2026-12-06"
  },
  {
   "confidence": "medium",
@@ -1364,6 +1595,17 @@
   "verified": "2026-11-22"
  },
  {
+  "confidence": "high",
+  "date_bs": "2083-09-18",
+  "exam": "koshi-psc-agriculture-officer",
+  "id": "koshi-psc-agriculture-officer-first-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1757/exam-center-agri1234/",
+  "title_en": "Koshi PSC — Agriculture Extension / Crop Development / Horticulture Development Officer 7th level First Paper exam",
+  "title_ne": "कोशी प्रदेश लोक सेवा — कृषि प्रसार / बाली विकास / बागवानी विकास अधिकृत सातौं तह प्रथम पत्र परीक्षा",
+  "verified": "2026-12-06"
+ },
+ {
   "confidence": "medium",
   "date_bs": "2083-09-19",
   "exam": "gandaki-psc-mlt",
@@ -1373,6 +1615,17 @@
   "title_en": "Gandaki PSC — Medical Lab Technologist 7th level First Paper exam",
   "title_ne": "गण्डकी प्रदेश लोक सेवा — मेडिकल ल्याब टेक्नोलोजिस्ट सातौं तह प्रथम पत्र परीक्षा",
   "verified": "2026-11-22"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-09-19",
+  "exam": "koshi-psc-agriculture-officer",
+  "id": "koshi-psc-agriculture-officer-second-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1757/exam-center-agri1234/",
+  "title_en": "Koshi PSC — Agriculture Extension / Crop Development / Horticulture Development Officer 7th level Second Paper exam",
+  "title_ne": "कोशी प्रदेश लोक सेवा — कृषि प्रसार / बाली विकास / बागवानी विकास अधिकृत सातौं तह द्वितीय पत्र परीक्षा",
+  "verified": "2026-12-06"
  },
  {
   "confidence": "medium",
@@ -1463,6 +1716,17 @@
   "verified": "2026-11-22"
  },
  {
+  "confidence": "high",
+  "date_bs": "2083-09-25",
+  "exam": "koshi-psc-livestock-officer",
+  "id": "koshi-psc-livestock-officer-first-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1757/exam-center-agri1234/",
+  "title_en": "Koshi PSC — Livestock Development Officer 7th level First Paper exam",
+  "title_ne": "कोशी प्रदेश लोक सेवा — पशुपन्छी विकास अधिकृत सातौं तह प्रथम पत्र परीक्षा",
+  "verified": "2026-12-06"
+ },
+ {
   "confidence": "medium",
   "date_bs": "2083-09-26",
   "exam": "gandaki-psc-public-health",
@@ -1485,6 +1749,17 @@
   "verified": "2026-11-22"
  },
  {
+  "confidence": "high",
+  "date_bs": "2083-09-26",
+  "exam": "koshi-psc-livestock-officer",
+  "id": "koshi-psc-livestock-officer-second-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1757/exam-center-agri1234/",
+  "title_en": "Koshi PSC — Livestock Development Officer 7th level Second Paper exam",
+  "title_ne": "कोशी प्रदेश लोक सेवा — पशुपन्छी विकास अधिकृत सातौं तह द्वितीय पत्र परीक्षा",
+  "verified": "2026-12-06"
+ },
+ {
   "confidence": "medium",
   "date_bs": "2083-09-27",
   "exam": "gandaki-psc-radiography",
@@ -1494,6 +1769,17 @@
   "title_en": "Gandaki PSC — Radiography Technologist 7th level First Paper exam",
   "title_ne": "गण्डकी प्रदेश लोक सेवा — रेडियोग्राफी टेक्नोलोजिस्ट सातौं तह प्रथम पत्र परीक्षा",
   "verified": "2026-11-22"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-09-27",
+  "exam": "koshi-psc-fisheries-officer",
+  "id": "koshi-psc-fisheries-officer-papers",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1757/exam-center-agri1234/",
+  "title_en": "Koshi PSC — Fisheries Development Officer 7th level First and Second Paper exams",
+  "title_ne": "कोशी प्रदेश लोक सेवा — मत्स्य विकास अधिकृत सातौं तह प्रथम तथा द्वितीय पत्र परीक्षा",
+  "verified": "2026-12-06"
  },
  {
   "confidence": "medium",
@@ -1530,6 +1816,138 @@
  },
  {
   "confidence": "high",
+  "date_bs": "2083-10-01",
+  "exam": "koshi-psc-education-officer",
+  "id": "koshi-psc-education-officer-first-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1758/exam-center-agri1/",
+  "title_en": "Koshi PSC — Education Officer 7th level First Paper exam (Ads 7016-7019/083-84)",
+  "title_ne": "कोशी प्रदेश लोक सेवा — शिक्षा अधिकृत सातौं तह प्रथम पत्र परीक्षा",
+  "verified": "2026-12-06"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-02",
+  "exam": "gandaki-psc-5th-sub-engineer",
+  "id": "gandaki-psc-5th-sub-engineer-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Sub-Engineer (Civil) 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग सब-इन्जिनियर (सिभिल) पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-02",
+  "exam": "koshi-psc-education-officer",
+  "id": "koshi-psc-education-officer-second-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1758/exam-center-agri1/",
+  "title_en": "Koshi PSC — Education Officer 7th level Second Paper exam (Ads 7016-7019/083-84)",
+  "title_ne": "कोशी प्रदेश लोक सेवा — शिक्षा अधिकृत सातौं तह द्वितीय पत्र परीक्षा",
+  "verified": "2026-12-06"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-03",
+  "exam": "gandaki-psc-5th-agriculture-asst",
+  "id": "gandaki-psc-5th-agriculture-asst-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Technical Assistant (Agriculture) 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग प्राविधिक सहायक (कृषि) पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-03",
+  "exam": "koshi-psc-education-officer",
+  "id": "koshi-psc-education-officer-third-paper",
+  "kind": "exam",
+  "source": "https://psc.koshi.gov.np/content/1758/exam-center-agri1/",
+  "title_en": "Koshi PSC — Education Officer 7th level Third Paper exam (Ads 7016-7019/083-84)",
+  "title_ne": "कोशी प्रदेश लोक सेवा — शिक्षा अधिकृत सातौं तह तृतीय पत्र परीक्षा",
+  "verified": "2026-12-06"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-04",
+  "exam": "gandaki-psc-5th-surveyor",
+  "id": "gandaki-psc-5th-surveyor-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Surveyor 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग सर्भेक्षक पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-05",
+  "exam": "gandaki-psc-5th-acupuncture",
+  "id": "gandaki-psc-5th-acupuncture-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Acupuncture Supervisor 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग अकुपञ्चर सुपरभाइजर पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-06",
+  "exam": "gandaki-psc-5th-kabiraj",
+  "id": "gandaki-psc-5th-kabiraj-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Kabiraj (Ayurveda) 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग कविराज (आयुर्वेद) पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-07",
+  "exam": "gandaki-psc-5th-dental-hygienist",
+  "id": "gandaki-psc-5th-dental-hygienist-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Dental Hygienist 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग डेन्टल हाइजिनिष्ट पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-09",
+  "exam": "gandaki-psc-5th-animal-health",
+  "id": "gandaki-psc-5th-animal-health-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Animal Health Technician / Animal Service Technician 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग पशु स्वास्थ्य प्राविधिक / पशु सेवा प्राविधिक पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-10",
+  "exam": "gandaki-psc-5th-education-asst",
+  "id": "gandaki-psc-5th-education-asst-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Technical Assistant (Education) 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग प्राविधिक सहायक (शिक्षा) पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-12",
+  "exam": "gandaki-psc-5th-biomedical",
+  "id": "gandaki-psc-5th-biomedical-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Biomedical Technician 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग बायोमेडिकल टेक्निसियन पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
+  "confidence": "high",
   "date_bs": "2083-10-13",
   "exam": "nmc-mbbs",
   "id": "nmcle-undergrad-magh-session",
@@ -1538,6 +1956,17 @@
   "title_en": "NMCLE undergraduate licensing exam (Magh 2083 session)",
   "title_ne": "NMC स्नातक तह नामदर्ता प्रमाणपत्र परीक्षा (माघ २०८३ सत्र)",
   "verified": "2026-10-31"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-13",
+  "exam": "gandaki-psc-5th-radiographer",
+  "id": "gandaki-psc-5th-radiographer-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Radiographer 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग रेडियोग्राफर पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
  },
  {
   "confidence": "medium",
@@ -1551,6 +1980,17 @@
   "verified": "2026-11-22"
  },
  {
+  "confidence": "high",
+  "date_bs": "2083-10-14",
+  "exam": "gandaki-psc-5th-anesthesia",
+  "id": "gandaki-psc-5th-anesthesia-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Anesthesia Supervisor 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग एनेस्थेसिया सुपरभाइजर पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
   "confidence": "medium",
   "date_bs": "2083-10-15",
   "exam": "section-officer-statistics",
@@ -1560,6 +2000,17 @@
   "title_en": "Section Officer — Statistics Officer Second Paper exam",
   "title_ne": "शाखा अधिकृत — तथ्याङ्क अधिकृत द्वितीय पत्र परीक्षा",
   "verified": "2026-11-22"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-15",
+  "exam": "gandaki-psc-5th-women-dev",
+  "id": "gandaki-psc-5th-women-dev-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Women Development Inspector 5th level First Phase exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग महिला विकास निरीक्षक पाँचौं तह प्रथम चरण परीक्षा",
+  "verified": "2026-11-29"
  },
  {
   "confidence": "medium",
@@ -1573,6 +2024,17 @@
   "verified": "2026-11-22"
  },
  {
+  "confidence": "high",
+  "date_bs": "2083-10-16",
+  "exam": "gandaki-psc-5th-senior-assistant",
+  "id": "gandaki-psc-5th-senior-assistant-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Senior Assistant (Administration/Accounts/Audit/Revenue) 5th level First Phase exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग वरिष्ठ सहायक (प्रशासन/लेखा/आ.ले.प./राजस्व) पाँचौं तह प्रथम चरण परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
   "confidence": "medium",
   "date_bs": "2083-10-17",
   "exam": "section-officer-electronics-eng",
@@ -1582,6 +2044,17 @@
   "title_en": "Section Officer — Electronics Engineer Second Paper exam",
   "title_ne": "शाखा अधिकृत — इलेक्ट्रोनिक्स इन्जिनियर द्वितीय पत्र परीक्षा",
   "verified": "2026-11-22"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-17",
+  "exam": "gandaki-psc-5th-staff-nurse",
+  "id": "gandaki-psc-5th-staff-nurse-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Staff Nurse 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग स्टाफ नर्स पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
  },
  {
   "confidence": "medium",
@@ -1595,6 +2068,17 @@
   "verified": "2026-11-22"
  },
  {
+  "confidence": "high",
+  "date_bs": "2083-10-18",
+  "exam": "gandaki-psc-5th-public-health-nurse",
+  "id": "gandaki-psc-5th-public-health-nurse-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Public Health Nurse 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग पब्लिक हेल्थ नर्स पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
   "confidence": "medium",
   "date_bs": "2083-10-19",
   "exam": "section-officer-mechanical-eng",
@@ -1606,6 +2090,17 @@
   "verified": "2026-11-22"
  },
  {
+  "confidence": "high",
+  "date_bs": "2083-10-19",
+  "exam": "gandaki-psc-5th-statistics-asst",
+  "id": "gandaki-psc-5th-statistics-asst-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Statistics Assistant 5th level First Phase exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग तथ्याङ्क सहायक पाँचौं तह प्रथम चरण परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
   "confidence": "medium",
   "date_bs": "2083-10-20",
   "exam": "section-officer-chemical-eng",
@@ -1615,6 +2110,17 @@
   "title_en": "Section Officer — Chemical Engineer First Paper exam",
   "title_ne": "शाखा अधिकृत — केमिकल इन्जिनियर प्रथम पत्र परीक्षा",
   "verified": "2026-11-22"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-20",
+  "exam": "gandaki-psc-5th-lab-technician",
+  "id": "gandaki-psc-5th-lab-technician-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Lab Technician 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग ल्याब टेक्निसियन पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
  },
  {
   "confidence": "medium",
@@ -1639,6 +2145,17 @@
   "verified": "2026-11-22"
  },
  {
+  "confidence": "high",
+  "date_bs": "2083-10-22",
+  "exam": "gandaki-psc-5th-pharmacy-supervisor",
+  "id": "gandaki-psc-5th-pharmacy-supervisor-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Pharmacy Supervisor 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग फार्मेसी सुपरभाइजर पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
+ },
+ {
   "confidence": "medium",
   "date_bs": "2083-10-23",
   "exam": "section-officer-meteorologist",
@@ -1648,6 +2165,17 @@
   "title_en": "Section Officer — Meteorologist Second Paper exam",
   "title_ne": "शाखा अधिकृत — मौसमविद् द्वितीय पत्र परीक्षा",
   "verified": "2026-11-22"
+ },
+ {
+  "confidence": "high",
+  "date_bs": "2083-10-23",
+  "exam": "gandaki-psc-5th-health-assistant",
+  "id": "gandaki-psc-5th-health-assistant-exam",
+  "kind": "exam",
+  "source": "https://ppsc.gandaki.gov.np/images/advertising/17955681249117_%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8C_2083-08-09.pdf",
+  "title_en": "Gandaki PSC — Health Assistant 5th level written exam",
+  "title_ne": "गण्डकी प्रदेश लोक सेवा आयोग हेल्थ असिष्टेन्ट पाँचौं तह लिखित परीक्षा",
+  "verified": "2026-11-29"
  },
  {
   "confidence": "medium",
